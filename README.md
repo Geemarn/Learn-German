@@ -28,6 +28,7 @@ Every file contains vocabulary with English translations, example sentences, gra
 | File | Topic |
 | :--- | :--- |
 | [Adjektivendungen](Grammatik_Adjektivendungen.md) | Adjective endings — the three article situations, tables, drills |
+| [Genitiv](Grammatik_Genitiv.md) | Possession, *-s/-es*, n-nouns, and *wegen / trotz / während / statt* |
 | [als vs. wenn](Grammatik_Als_vs_Wenn.md) | *als* vs *wenn* with side-by-side comparison |
 
 ### Lektion 1 — Glück im Alltag
@@ -122,7 +123,7 @@ Every file contains vocabulary with English translations, example sentences, gra
 
 ## Core grammar checklist
 
-- **Connectors:** weil · da (= weil, oft schriftlich) · obwohl · trotzdem · deshalb · denn · wegen (+ Genitiv)
+- **Connectors:** weil · da (= weil, oft schriftlich) · obwohl · trotzdem · deshalb · denn · wegen (+ Genitiv) — full topic in [Genitiv](Grammatik_Genitiv.md)
 - **Futur I:** werden + Infinitiv (Vermutung, Versprechen, Plan, starke Aufforderung)
 - **als vs wenn:** *als* = single past event · *wenn* = present/future or repeated past
 - **Relativsätze:** der / die / das / den / dem / denen
